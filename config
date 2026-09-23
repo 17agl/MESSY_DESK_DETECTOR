@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/17agl/MESSY_DESK_DETECTOR.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
